@@ -1,0 +1,52 @@
+#jw-container {
+	overflow: hidden;
+	margin: 0;
+	padding: 0;
+	background: #000;
+	border-radius: 16px;
+	background-repeat: no-repeat !important;
+	background-size: cover !important;
+}
+
+#ncplayer {
+	top: 0 !important;
+	left: 0 !important;
+	right: 0 !important;
+	bottom: 0 !important;
+	margin-bottom: 70px;
+}
+
+.jwplayer {
+	position: absolute !important;
+}
+
+.jwplayer .jw-preview {
+	background-size: cover !important;
+}
+
+.jw-icon-rewind,
+.jw-settings-sharing {
+	display: none !important;
+}
+
+.jw-controlbar .jw-button-image {
+	max-height: 30px !important;
+}
+
+.jw-logo-bottom-right,
+.jw-logo-bottom-left {
+	max-width: 200px;
+	margin-right: 0 !important;
+	margin-left: 0 !important;
+}
+
+.jw-breakpoint-7:not(.jw-flag-audio-player) .jw-controlbar .jw-slider-horizontal.jw-chapter-slider-time,
+.jw-breakpoint-7:not(.jw-flag-audio-player) .jw-controlbar .jw-slider-time {
+	padding: 0 20px !important;
+	height: 34px;
+}
+
+/*.jw-button-container {*/
+/*	padding: 0 !important;*/
+/*	margin-top: -6px !important;*/
+/*}*/
